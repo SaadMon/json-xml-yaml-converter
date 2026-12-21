@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Format Converter — JSON • XML • YAML</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <h1>Data Format Converter</h1>
+        <span class="subtitle">JSON &bull; XML &bull; YAML</span>
+      </div>
+    </header>
+
+    <!-- Control Bar -->
+    <section class="controls">
+      <div class="select-group">
+        <label for="sourceFormat">From</label>
+        <select id="sourceFormat">
+          <option value="json" selected>JSON</option>
+          <option value="xml">XML</option>
+          <option value="yaml">YAML</option>
+        </select>
+      </div>
+
+      <button id="swapBtn" class="btn btn-secondary" title="Swap formats and move output to input">
+        ⇄ Swap
+      </button>
+
+      <div class="select-group">
+        <label for="targetFormat">To</label>
+        <select id="targetFormat">
+          <option value="json">JSON</option>
+          <option value="xml">XML</option>
+          <option value="yaml" selected>YAML</option>
+        </select>
+      </div>
+
+      <button id="convertBtn" class="btn btn-primary">Convert</button>
+    </section>
+
+    <!-- Dual-Pane Workspace -->
+    <main class="workspace">
+      <!-- Input Pane -->
+      <section class="pane">
+        <div class="pane-header">
+          <div class="pane-title">
+            <span>INPUT</span>
+            <span id="inputBadge" class="badge badge-json">JSON</span>
+          </div>
+          <div class="pane-actions">
+            <div class="font-controls">
+              <button class="btn-icon" id="inputFontDec" title="Decrease font size">A-</button>
+              <span class="font-size-label" id="inputFontSize">14px</span>
+              <button class="btn-icon" id="inputFontInc" title="Increase font size">A+</button>
+            </div>
+            <button id="formatBtn" class="btn btn-ghost">Format</button>
+            <button id="sampleBtn" class="btn btn-ghost">Load Sample</button>
+            <button id="clearBtn" class="btn btn-ghost">Clear</button>
+          </div>
+        </div>
+
+        <div class="editor-wrapper" id="inputWrapper">
+          <pre class="editor-highlight" id="inputHighlight" aria-hidden="true"></pre>
+          <textarea
+            id="inputText"
+            class="editor-textarea"
+            spellcheck="false"
+            placeholder="Paste JSON, XML, or YAML here..."
+          ></textarea>
+        </div>
+      </section>
+
+      <!-- Output Pane -->
+      <section class="pane">
+        <div class="pane-header">
+          <div class="pane-title">
+            <span>OUTPUT</span>
+            <span id="outputBadge" class="badge badge-yaml">YAML</span>
+          </div>
+          <div class="pane-actions">
+            <div class="font-controls">
+              <button class="btn-icon" id="outputFontDec" title="Decrease font size">A-</button>
+              <span class="font-size-label" id="outputFontSize">14px</span>
+              <button class="btn-icon" id="outputFontInc" title="Increase font size">A+</button>
+            </div>
+            <button id="copyBtn" class="btn btn-ghost">Copy</button>
+            <button id="downloadBtn" class="btn btn-ghost">Download</button>
+          </div>
+        </div>
+
+        <div class="editor-wrapper" id="outputWrapper">
+          <pre class="editor-highlight" id="outputHighlight" aria-hidden="true"></pre>
+          <textarea
+            id="outputText"
+            class="editor-textarea"
+            readonly
+            spellcheck="false"
+            placeholder="Converted result appears here..."
+          ></textarea>
+        </div>
+      </section>
+    </main>
+
+    <!-- Status Bar -->
+    <footer class="status-bar" id="statusBar">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">Ready — Paste input and click Convert</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
