@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner Image (Replace the path below with the actual path where you save the image in your repo) -->
-  <img src="./docs/banner.png" alt="Format Converter Banner" width="100%" />
+  <img src="docs/first_page_readme.jpeg" alt="Format Converter Banner" width="100%" />
 
   <br />
 
