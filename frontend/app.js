@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080/api/convert";
+const API_URL = "http://localhost:8080/api/convertor/convert";
 
 const sourceSelect = document.getElementById("sourceFormat");
 const targetSelect = document.getElementById("targetFormat");
