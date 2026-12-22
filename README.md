@@ -38,6 +38,7 @@
 ## 🌐 Live Demo
 
 > 🚀 **Frontend Demo:** [**https://your-project-name.vercel.app**](https://your-project-name.vercel.app) 
+
 *Note: Since the backend runs on **Apache Tomcat 10.1**, you will need to host the WAR backend separately (e.g., on Render, Railway, or a VPS with Docker) and update `API_URL` in `frontend/app.js` if you want the live Vercel frontend to talk to a remote server.*
 
 ---
