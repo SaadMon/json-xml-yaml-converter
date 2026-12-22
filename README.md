@@ -1,8 +1,9 @@
 <div align="center">
 
   <!-- Banner Image (Replace the path below with the actual path where you save the image in your repo) -->
-  <img src="docs/first_page_readme.jpeg" alt="Format Converter Banner" width="100%" />
-
+  <a href="https://drive.google.com/file/d/1RPcn406juCW5eeg5TKaC3FSxOaBRgLs-/view?usp=drive_link">
+    <img src="docs/first_page_readme.jpeg" alt="Format Converter Banner — watch the demo video" width="100%" />
+  </a>
   <br />
 
   <h1>🔄 Format Converter</h1>
@@ -11,10 +12,10 @@
     Convert seamlessly between <strong>JSON</strong>, <strong>XML</strong>, and <strong>YAML</strong> via a custom <strong>Jakarta EE (JAX-RS)</strong> REST API &amp; Vanilla Web UI.
   </p>
 
-  <!-- Tech & Status Badges -->
+   <!-- Tech & Status Badges -->
   <p>
-    <a href="https://your-project-name.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo on Vercel" />
+    <a href="https://drive.google.com/file/d/1RPcn406juCW5eeg5TKaC3FSxOaBRgLs-/view?usp=drive_link">
+      <img src="https://img.shields.io/badge/Video%20Demo-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch the demo video on Google Drive" />
     </a>
     <img src="https://img.shields.io/badge/Java-Jakarta%20EE-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Jakarta EE" />
     <img src="https://img.shields.io/badge/Server-Tomcat%2010.1-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat 10.1" />
@@ -35,11 +36,9 @@
 
 ---
 
-## 🌐 Live Demo
+## 🎬 Demo Video
 
-> 🚀 **Frontend Demo:** [**https://your-project-name.vercel.app**](https://your-project-name.vercel.app) 
-
-*Note: Since the backend runs on **Apache Tomcat 10.1**, you will need to host the WAR backend separately (e.g., on Render, Railway, or a VPS with Docker) and update `API_URL` in `frontend/app.js` if you want the live Vercel frontend to talk to a remote server.*
+[Watch the demo video on Google Drive](https://drive.google.com/file/d/1RPcn406juCW5eeg5TKaC3FSxOaBRgLs-/view?usp=drive_link).
 
 ---
 
