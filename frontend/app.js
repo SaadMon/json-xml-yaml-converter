@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080/api/convertor/convert";
+const API_URL = "http://localhost:8080/backend_war_exploded/api/convertor/convert";
 
 const sourceSelect = document.getElementById("sourceFormat");
 const targetSelect = document.getElementById("targetFormat");
@@ -14,6 +14,8 @@ const outputWrapper = document.getElementById("outputWrapper");
 
 const statusDot = document.getElementById("statusDot");
 const statusText = document.getElementById("statusText");
+const themeToggle = document.getElementById("themeToggle");
+const THEME_STORAGE_KEY = "formatConverterTheme";
 
 const SAMPLES = {
   json: JSON.stringify({
@@ -26,6 +28,37 @@ const SAMPLES = {
   xml: `<?xml version="1.0" encoding="UTF-8"?>\n<student active="true">\n  <name>Saad</name>\n  <program>WISD</program>\n  <year>2026</year>\n  <skills>\n    <skill>Java</skill>\n    <skill>Python</skill>\n  </skills>\n</student>`,
   yaml: `name: Saad\nprogram: WISD\nactive: true\nyear: 2026\nskills:\n  - Java\n  - Python\n  - SQL`
 };
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const isDark = theme === "dark";
+  themeToggle.querySelector(".theme-toggle-icon").textContent = isDark ? "☀" : "☾";
+  themeToggle.querySelector(".theme-toggle-label").textContent = isDark ? "Light mode" : "Dark mode";
+  themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+try {
+  const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+  if (savedTheme === "dark" || savedTheme === "light") {
+    applyTheme(savedTheme);
+  }
+} catch (error) {
+  console.warn("Could not read the saved theme preference.", error);
+}
+
+themeToggle.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nextTheme);
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+  } catch (error) {
+    console.warn("Could not save the theme preference.", error);
+  }
+  themeToggle.classList.remove("is-changing");
+  void themeToggle.offsetWidth;
+  themeToggle.classList.add("is-changing");
+});
 
 // --- Status Helper ---
 function setStatus(type, message) {

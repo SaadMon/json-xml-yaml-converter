@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Data Format Converter — JSON • XML • YAML</title>
+  <link rel="icon" type="image/png" href="../docs/xml-json-yaml-convertor-high-resolution-logo.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,9 +12,22 @@
     <!-- Header -->
     <header class="header">
       <div class="brand">
+        <img
+          class="brand-logo"
+          src="../docs/xml-json-yaml-convertor-high-resolution-logo.png"
+          alt="XML JSON YAML converter logo"
+        />
+
         <h1>Data Format Converter</h1>
         <span class="subtitle">JSON &bull; XML &bull; YAML</span>
       </div>
+      <button
+        id="themeToggle"
+        class="btn btn-secondary"
+        type="button"
+        aria-label="Switch to light mode"
+        aria-pressed="true"
+      ><span class="theme-toggle-icon" aria-hidden="true">☀</span> <span class="theme-toggle-label">Light mode</span></button>
     </header>
 
     <!-- Control Bar -->
